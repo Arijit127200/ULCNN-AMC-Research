@@ -1,0 +1,6 @@
+# Starting environment; exact versions may vary by Kaggle runtime.
+numpy
+matplotlib
+scikit-learn
+torch
+jupyter
