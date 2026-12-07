@@ -1,0 +1,37 @@
+{
+  "trainable_parameters": 9261,
+  "fp32_parameter_storage_KB": 36.17578125,
+  "state_dict_KB": 38.03515625,
+  "MACs_per_sample": 191840,
+  "estimated_FLOPs_per_sample": 383680,
+  "CPU": {
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "logical_cpu_count": 4
+  },
+  "CPU_1thread": {
+    "threads": 1,
+    "warmup_runs": 100,
+    "timed_runs": 1000,
+    "mean_ms": 3.600758868989942,
+    "median_ms": 3.515954998874804,
+    "p95_ms": 4.0730561515374575
+  },
+  "CPU_4thread": {
+    "threads": 4,
+    "warmup_runs": 100,
+    "timed_runs": 1000,
+    "mean_ms": 4.386168456989253,
+    "median_ms": 4.349416500190273,
+    "p95_ms": 4.73347420047503
+  },
+  "GPU": {
+    "available": true,
+    "device_name": "Tesla T4",
+    "mean_latency_ms": 4.524957859997812,
+    "median_latency_ms": 4.42696749996685,
+    "throughput_samples_per_sec": 220.99653321423054,
+    "peak_inference_memory_MB": 17.47265625
+  },
+  "deployment_seed": 2018
+}

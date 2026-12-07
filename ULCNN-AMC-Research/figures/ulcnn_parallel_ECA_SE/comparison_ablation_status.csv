@@ -1,0 +1,5 @@
+model,accuracy_mean_%,accuracy_std_pp,parameters,MACs/sample,CPU latency_ms,status
+Original ULCNN,,,,,,Not run in this notebook
+ULCNN + ECA,,,,,,Not run in this notebook
+ULCNN + SE,,,,,,Not run in this notebook
+ULCNN + Parallel ECA-SE,62.20909090909091,0.2700612113044806,9261.0,191840.0,3.600758868989942,Measured here

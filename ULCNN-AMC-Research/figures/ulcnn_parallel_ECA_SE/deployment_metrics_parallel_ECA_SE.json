@@ -1,0 +1,11 @@
+{
+  "parameters": 9261,
+  "approx_MACs_per_sample": 191840,
+  "deployment_checkpoint_seed": 2018,
+  "cpu_1thread_mean_ms": 3.600758868989942,
+  "cpu_1thread_median_ms": 3.515954998874804,
+  "cpu_1thread_p95_ms": 4.0730561515374575,
+  "cpu_4thread_mean_ms": 4.386168456989253,
+  "cpu_4thread_median_ms": 4.349416500190273,
+  "cpu_4thread_p95_ms": 4.73347420047503
+}
